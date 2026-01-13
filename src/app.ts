@@ -1,9 +1,6 @@
-/// <reference path="components/project-input.ts"/>
-/// <reference path="components/project-list.ts"/>
+import { ProjectInput } from "./components/project-input.js";
+import { ProjectList } from "./components/project-list.js";
 
-namespace App {
-  
-  const prjInput_01 = new ProjectInput();
-  const active_prjList_01 = new ProjectList("active");
-  const finished_prjList_01 = new ProjectList("finished");
-}
+const prjInput_01 = new ProjectInput();
+const active_prjList_01 = new ProjectList("active");
+const finished_prjList_01 = new ProjectList("finished");
